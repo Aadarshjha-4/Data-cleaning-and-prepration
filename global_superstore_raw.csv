@@ -1,0 +1,526 @@
+Order ID,Order Date,Customer Name,Segment,Country,Region,Category,Sub-Category,Sales,Quantity,Discount,Profit
+GS-5111,04/25/2025,Karen Smith,Corporate,United Kingdom,Central,Furniture,Tables,1474.96,6,0.4,177.82
+GS-5038,2023-11-19,Joseph Williams,Consumer,India,Oceania,Technology,Accessories,3342.94,6,0.2,431.15
+GS-5161,2023-09-12,William Miller,Corporate,Australia,South,Technology,Phones,2991.62,4,0,300.88
+GS-5059,08/27/25,,Consumer,United States,EMEA,Office Supplies,Art,27.28,9,0.4,5.1
+GS-5393,08/24/25,Karen Johnson,Consumer,United Kingdom,EMEA,Technology,Copiers,1001.61,4,0,107.99
+GS-5199,23-10-2024,,Home Office,United States,South,Office Supplies,Paper,648.18,3,0,112.68
+GS-5225,14-06-2023,Jennifer Jones,Home Office,United Kingdom,South,Furniture,Furnishings,3519.86,8,0.3,-326.38
+GS-5358,2023-12-07,Joseph Martinez,Home Office,Germany,East,Office Supplies,Supplies,1135.87,5,0,155.58
+GS-5084,01/31/2023,Jennifer Williams,Corporate,Australia,South,Furniture,Bookcases,3568.93,7,0,264.93
+GS-5300,01/11/23,John Garcia,Home Office,Germany,Central,Technology,Accessories,881.83,2,0.1,113.21
+GS-5394,2025-12-27,Susan Rodriguez,Home Office,India,West,Technology,Copiers,990.38,1,0.1,58.7
+GS-5167,10/23/2023,Mary Jones,Consumer,Mexico,Central,Furniture,Furnishings,3731.72,9,0,103.47
+GS-5115,23-10-2025,,Corporate,France,CENTRAL,Technology,Phones,1439.98,4,0.4,453.87
+GS-5019,09/03/23,Barbara Johnson,Corporate,United States,North Asia,Office Supplies,Paper,1886.23,8,0,589.54
+GS-5133,04/30/23,Jessica Rodriguez,Corporate,Germany,West,Office Supplies,Binders,1028.11,8,0.1,103.37
+GS-5348,08/05/23,Thomas Garcia,Home Office,Germany,EMEA,Furniture,Chairs,827.22,1,0,-123.43
+GS-5247,2023-10-22,Charles Johnson,Consumer,India,EMEA,Office Supplies,Paper,1564.97,9,0.2,216.34
+GS-5182,06/20/2025,Sarah Williams,Home Office,United Kingdom,EAST,Furniture,Tables,2826.97,7,0.15,451.8
+GS-5073,2024-04-28,Robert Martinez,Home Office,India,EMEA,Furniture,Bookcases,1402.71,2,0.1,15.81
+GS-5486,01-11-2024,Barbara Rodriguez,Consumer,Australia,North Asia,Office Supplies,Labels,611.33,6,0,211.37
+GS-5418,07-06-2024,Jennifer Brown,Home Office,Australia,EMEA,Furniture,Bookcases,1294.68,3,0.1,-114.7
+GS-5043,2025-09-29,Sarah Brown,Home Office,United States,East,Office Supplies,Paper,53.8,9,0,17.71
+GS-5261,2023-07-01,Elizabeth Jones,Consumer,India,South,Furniture,Chairs,133.68,4,0,20.75
+GS-5160,10/12/2024,Patricia Williams,Consumer,United Kingdom,EMEA,Furniture,Tables,2541.78,5,0.4,220.91
+GS-5384,2025-01-29,Robert Brown,Corporate,Mexico,North Asia,Furniture,Chairs,,6,0,49.82
+GS-5110,2024-10-15,Michael Jones,Home Office,Canada,WEST,Office Supplies,Labels,552.55,5,0.15,31.67
+GS-5259,04/12/24,Barbara Smith,Home Office,Mexico,East,Technology,Phones,2577.58,4,0,839.62
+GS-5327,2024-11-20,Richard Davis,Corporate,Australia,EMEA,Office Supplies,Supplies,546.38,3,0.3,163.51
+GS-5463,17-11-2024,Elizabeth Garcia,Home Office,Canada,South,Furniture,Chairs,1046.43,4,0,88.67
+GS-5132,12/23/2025,Jessica Brown,Consumer,India,Oceania,Technology,Phones,2251.54,2,0,408.83
+GS-5379,07/14/2023,William Miller,Consumer,France,Oceania,Office Supplies,Paper,113.47,1,0.15,38.22
+GS-5009,15-06-2023,Richard Davis,Corporate,France,OCEANIA,Office Supplies,Storage,288.77,3,0.3,
+GS-5097,29-03-2024,James Smith,Home Office,Australia,Central,Technology,Machines,,7,0.2,628.13
+GS-5377,02-03-2025,Sarah Rodriguez,Corporate,United Kingdom,North Asia,Technology,Machines,1499.95,5,0.3,327.94
+GS-5146,05/05/2023,Mary Smith,Home Office,United States,Central,Office Supplies,Supplies,371.82,2,0.3,107.95
+GS-5330,2025-11-08,John Martinez,Home Office,India,,Furniture,Furnishings,2793.41,5,0,
+GS-5032,2023-05-29,Jennifer Miller,Consumer,India,East,Technology,Machines,7053.04,5,0,1695.07
+GS-5416,25-10-2025,Thomas Smith,Consumer,United States,East, technology  ,Machines,6404.32,9,0.1,2112.07
+GS-5405,01/20/24,Jennifer Garcia,Corporate,Australia,EMEA,Technology,Accessories,421.61,4,0.2,21.1
+GS-5042,06/24/2023,Charles Brown,Home Office,United States,NORTH ASIA,Technology,Accessories,154.98,2,0.3,37.37
+GS-5082,2024-08-03,William Miller,Corporate,Germany,Oceania,Technology,Phones,2754.68,6,0.3,180.18
+GS-5220,10/26/24,Patricia Williams,Corporate,India,East,Office Supplies,Storage,429.76,3,0,76.09
+GS-5035,05/27/2024,Barbara Smith,Corporate,Germany,Oceania, office supplies  ,Paper,77.17,9,0.1,23.66
+GS-5359,05/23/2023,Charles Williams,Home Office,India,Oceania,Furniture,Chairs,1269.15,2,0,
+GS-5211,20-07-2023,Richard Garcia,Consumer,United Kingdom,Oceania,Office Supplies,Labels,363.94,4,0,52.7
+GS-5315,05/18/24,Jennifer Johnson,Consumer,United States,North Asia,Furniture,Furnishings,3130.66,6,0,250.46
+GS-5206,10-02-2025,Michael Miller,Corporate,Australia,West,Office Supplies,Storage,333.68,4,0.1,72.27
+GS-5336,02/02/2024,Jennifer Jones,Corporate,Canada,West,Office Supplies,Paper,1599.25,8,0.1,368.9
+GS-5274,31-07-2025,Jennifer Williams,Consumer,Australia,EMEA,Technology,Accessories,783.01,1,0.2,233.52
+GS-5290,15-10-2025,Robert Johnson,Consumer,Canada,EMEA,Furniture,Furnishings,76.22,3,0.4,7.81
+GS-5150,2024-06-22,James Garcia,Corporate,United Kingdom,EMEA,Technology,Accessories,563.23,,0.15,127.29
+GS-5387,12/01/2023,Elizabeth Jones,Corporate,France,Oceania,Technology,Accessories,829.47,1,0.1,
+GS-5106,02/16/25,Karen Brown,Corporate,Mexico,West,Technology,Machines,,1,0,153.67
+GS-5494,09/07/2024,Elizabeth Jones,Home Office,Germany,East,Technology,Phones,8918.85,8,0.15,3094.32
+GS-5441,12/15/25,Thomas Rodriguez,Consumer,Australia,Central,Furniture,Tables,2096.77,5,0.4,193.8
+GS-5028,2023-10-20,Robert Garcia,Consumer,India,West,Office Supplies,Labels,1061.74,4,0,412.64
+GS-5433,06/02/24,Richard Miller,Corporate,Mexico,EMEA,Office Supplies,Labels,220.89,3,0,86.39
+GS-5102,11/04/25,Thomas Martinez,Consumer,Mexico,West,Furniture,Chairs,3688.21,5,0,
+GS-5159,2023-03-21,Linda Williams,Home Office,France,Central,Office Supplies,Storage,2543.8,9,0,179.97
+GS-5414,02/18/2025,Susan Williams,Home Office,Australia,West,Furniture,Bookcases,,5,0.2,-266.42
+GS-5267,2024-06-25,Jennifer Smith,Corporate,Canada,Oceania,Furniture,Chairs,809.65,9,0,-109.21
+GS-5063,2025-04-23,Linda Smith,Home Office,France,South,Technology,Accessories,911.38,7,0,98.64
+GS-5465,2025-07-06,Jessica Martinez,Consumer,France,Central,Technology,Copiers,1136.16,8,0,257.68
+GS-5256,04/12/24,Barbara Williams,Consumer,United Kingdom,East,Furniture,Tables,688.23,1,0,-81.58
+GS-5030,2024-11-09,James Miller,Corporate,United Kingdom,North Asia,Furniture,Tables,1902.67,4,0,-242.59
+GS-5389,06/18/2023,James Johnson,Consumer,France,EMEA,Office Supplies,Supplies,1746.83,6,0,178.2
+GS-5366,06/22/2024,Linda Davis,Corporate,Mexico,,Technology,Accessories,665.97,6,0.1,165.89
+GS-5058,03/18/2024,Thomas Rodriguez,Home Office,Germany,Central,Office Supplies,Paper,356.79,7,0.4,48.87
+GS-5454,02/25/2023,Richard Miller,Home Office,Australia,Central,Furniture,Bookcases,3843.06,7,0,361.97
+GS-5242,2025-09-17,James Garcia,Corporate,Australia,South,Technology,Copiers,378.59,1,0,47.18
+GS-5452,06/29/2024,Charles Smith,Home Office,France,East,Technology,Machines,5854.53,5,0.2,446.5
+GS-5034,2024-02-18,Mary Williams,Corporate,Germany,East,Technology,Accessories,3269.35,4,0.15,684.36
+GS-5254,2025-01-02,Thomas Johnson,Consumer,France,West,Furniture,Bookcases,3583.9,9,0,138.09
+GS-5101,12/24/2025,Mary Smith,Consumer,Germany,West,Technology,Copiers,638.68,1,0,77.47
+GS-5306,2023-11-06,Thomas Williams,Consumer,France,EMEA,Furniture,Bookcases,2240.17,4,0.2,-176.28
+GS-5269,02/28/25,Robert Miller,Corporate,Mexico,NORTH ASIA,Office Supplies,Art,217.9,1,0.1,79.39
+GS-5329,10/22/2025,Linda Brown,Consumer,Germany,EMEA,Furniture,Tables,4828.74,7,0.15,794.74
+GS-5461,08/06/2024,Jennifer Smith,Home Office,Canada,South,Furniture,Bookcases,900.9,4,0.3,-102.83
+GS-5114,2024-10-30,Sarah Johnson,Corporate,Canada,East,Office Supplies,Storage,46.3,2,0.3,17.36
+GS-5135,11/07/2024,Karen Smith,Consumer,United States,,Furniture,Tables,1422.73,3,0,27.94
+GS-5367,07/30/25,Patricia Johnson,Corporate,United Kingdom,South,Office Supplies,Labels,261.21,8,0,23.83
+GS-5396,2024-10-08,Elizabeth Miller,Home Office,Australia,South,Furniture,Chairs,133.32,2,0.15,8.43
+GS-5099,01/20/25,Robert Brown,Home Office,India,,Technology,Accessories,1120.02,4,0,60.74
+GS-5113,2024-12-12,Jennifer Davis,Corporate,Canada,SOUTH,Furniture,Tables,1918.32,4,0.1,-181.06
+GS-5390,11/13/2024,Jessica Jones,Corporate,India,Central,Technology,Machines,6972.36,5,0,900.8
+GS-5180,2023-03-12,Mary Smith,Corporate,Mexico,South,Furniture,Chairs,7457.39,9,0,508.7
+GS-5476,05-10-2024,Susan Williams,Corporate,United Kingdom,EMEA,Office Supplies,Binders,701.73,3,0.2,80.12
+GS-5012,08/01/23,Richard Miller,Corporate,Mexico,EMEA,Office Supplies,Supplies,345.81,2,0.1,24.82
+GS-5368,2024-06-28,Michael Johnson,Consumer,United States,South,Furniture,Furnishings,2497.25,6,0,-165.62
+GS-5235,2025-07-30,Karen Brown,Home Office,United States,East,Furniture,Tables,242.76,2,0.1,-24.89
+GS-5487,02/09/24,James Williams,Corporate,France,Central,Office Supplies,Labels,200.54,3,0.4,28.16
+GS-5055,09-12-2023,Richard Johnson,Home Office,United Kingdom,Central,Technology,Accessories,1144.78,8,0.1,229.16
+GS-5038,2023-11-19,Joseph Williams,Consumer,India,Oceania,Technology,Accessories,3342.94,6,0.2,431.15
+GS-5288,12/27/2025,David Smith,Home Office,United States,South,Office Supplies,Storage,753.8,6,0,186.74
+GS-5172,10/19/24,Barbara Brown,Consumer,Canada,NORTH ASIA,Technology,Copiers,4428.26,5,0,1414.44
+GS-5363,09/12/2025,Mary Williams,Consumer,India,Oceania,Furniture,Tables,3790.38,5,0,-492.62
+GS-5279,03/31/23,Karen Garcia,Corporate,Mexico,West,Furniture,Chairs,1249.09,5,0.3,-169.11
+GS-5317,01/14/2025,Jessica Davis,Home Office,United States,North Asia,Technology,Copiers,185.67,2,0.3,55.78
+GS-5469,10/13/24,Elizabeth Martinez,Consumer,Australia,EMEA,Furniture,Bookcases,7074.01,9,0.1,533.63
+GS-5394,2025-12-27,Susan Rodriguez,Home Office,India,West,Technology,Copiers,990.38,1,0.1,58.7
+GS-5208,2023-10-25,Richard Smith,Home Office,India,North Asia,Technology,Phones,193.73,3,0.1,50.99
+GS-5109,02/21/2024,Linda Brown,Consumer,Mexico,EMEA,Technology,Phones,168.47,2,0.15,56.4
+GS-5125,2023-04-26,Karen Garcia,Home Office,Canada,South,Technology,Accessories,447.82,,0,76.09
+GS-5203,2023-01-16,Richard Williams,Corporate,Germany,West,Furniture,Bookcases,1573.08,6,0.3,-36.14
+GS-5239,07/04/24,Charles Jones,Consumer,Mexico,EMEA,Furniture,Tables,75.61,3,0.4,-2.28
+GS-5406,2024-10-12,David Brown,Consumer,United States,North Asia,Furniture,Tables,3595.87,6,0.3,-159.84
+GS-5293,2024-09-25,Sarah Williams,Home Office,Australia,EMEA,Office Supplies,Storage,271.88,3,0.1,93.65
+GS-5493,11/24/2024,Michael Garcia,Consumer,France,North Asia,Technology,Copiers,481.92,2,0,77.98
+GS-5218,2024-05-08,Robert Martinez,Consumer,India,Oceania,Technology,Machines,6738.43,7,0,575.4
+GS-5325,2024-09-17,Mary Rodriguez,Consumer,United Kingdom,CENTRAL,Technology,Phones,3692.45,4,0,583.19
+GS-5435,10/30/2023,Richard Rodriguez,Home Office,Australia,North Asia,Office Supplies,Labels,494.78,3,0.4,121.86
+GS-5326,06-12-2023,Patricia Jones,Home Office,Mexico,EMEA,Technology,Phones,2033.61,2,0.3,488.42
+GS-5033,11/25/24,Joseph Smith,Consumer,India,East,Technology,Accessories,4181.01,3,0,545.03
+GS-5237,11/01/2024,Barbara Rodriguez,Consumer,Australia,East,Technology,Copiers,338.34,4,0.15,109.31
+GS-5192,03/08/25,Thomas Miller,Home Office,Mexico,North Asia,Technology,Machines,2047.26,6,0.4,467.63
+GS-5086,03/05/2025,David Smith,Corporate,United States,EMEA, office supplies  ,Storage,733.71,3,0.1,195.99
+GS-5175,07/13/2024,Jennifer Smith,Consumer,Australia,East,Technology,Copiers,3620.13,5,0,817.32
+GS-5094,11/02/24,,Corporate,Germany,West,Office Supplies,Labels,109.56,,0,35.57
+GS-5292,11/14/2023,Joseph Miller,Home Office,India,Oceania,Office Supplies,Storage,,3,0.4,48.3
+GS-5222,29-05-2024,Elizabeth Martinez,Consumer,Australia,East,Technology,Machines,114.32,1,0.3,31.35
+GS-5168,03/25/23,Barbara Miller,Consumer,India,EMEA,Office Supplies,Labels,208.16,3,0,52.03
+GS-5252,04/04/2023,Mary Miller,Consumer,Australia,South,Technology,Copiers,,8,0.3,806.76
+GS-5036,2025-03-16,Susan Davis,Consumer,United Kingdom,West,Technology,Copiers,5655.02,6,0.1,1949.47
+GS-5486,01-11-2024,Barbara Rodriguez,Consumer,Australia,North Asia,Office Supplies,Labels,611.33,6,0,211.37
+GS-5328,05/17/2023,John Miller,Corporate,France,West,Technology,Machines,6297.99,7,0.3,1576.66
+GS-5484,11/05/25,Susan Miller,Consumer,Australia,West,Furniture,Bookcases,2028.11,9,0.2,194.07
+GS-5179,12-08-2023,James Garcia,Home Office,Mexico,West,Technology,Machines,1353.9,9,0,243.58
+GS-5223,2023-07-29,Thomas Williams,Home Office,Germany,,Furniture,Tables,1621.97,3,0.2,-57.85
+GS-5142,04/22/23,Susan Martinez,Consumer,Australia,East,Furniture,Furnishings,733.22,2,0.3,-99.88
+GS-5319,2024-05-10,Charles Jones,Home Office,Germany,South,Furniture,Bookcases,4425.14,9,0.3,-623.81
+GS-5115,23-10-2025,,Corporate,France,CENTRAL,Technology,Phones,1439.98,4,0.4,453.87
+GS-5437,04-07-2024,Richard Brown,Corporate,Germany,North Asia,Office Supplies,Binders,190.96,1,0.2,62.22
+GS-5270,06/27/2023,Michael Johnson,Consumer,Mexico,Oceania,Technology,Machines,9844.96,9,0.2,638.48
+GS-5026,01-11-2025,David Martinez,Corporate,Canada,EMEA,Technology,Phones,5694.08,9,0.4,1057.41
+GS-5193,10/22/25,Susan Garcia,Consumer,France,North Asia,Furniture,Bookcases,1604.41,3,0.1,280.68
+GS-5226,02/01/2025,Michael Brown,Corporate,United Kingdom,EMEA,Furniture,Bookcases,364.51,9,0.3,23.24
+GS-5213,01/02/2023,Charles Garcia,Corporate,India,Oceania,Technology,Copiers,6298.49,5,0,1782.11
+GS-5201,2023-12-22,Jennifer Martinez,Consumer,France,West,Furniture,Chairs,240.46,8,0.15,36.9
+GS-5468,08/28/2023,Robert Jones,Home Office,France,EMEA,Furniture,Furnishings,2931.05,4,0,-345.32
+GS-5118,28-07-2023,Patricia Williams,Corporate,France,Central,Furniture,Chairs,1548.2,5,0.15,300.88
+GS-5238,08/21/2023,Charles Davis,Consumer,United Kingdom,Oceania,Office Supplies,Storage,744.87,5,0,56.47
+GS-5398,03/03/25,Patricia Johnson,Consumer,India,North Asia,Technology,Copiers,6084.03,9,0.1,765.25
+GS-5495,09/22/2024,Elizabeth Brown,Home Office,United States,EMEA,Technology,Phones,11408.07,8,0,2833.48
+GS-5013,01-01-2023,Mary Johnson,Home Office,Australia,East,Office Supplies,Storage,163.3,1,0,62.4
+GS-5370,08/17/25,Jessica Jones,Consumer,Canada,West,Technology,Machines,7605.36,8,0.2,680.83
+GS-5432,08/19/23,David Williams,Consumer,United States,EAST,Furniture,Chairs,923.21,6,0.1,-80.02
+GS-5483,06/20/2025,Patricia Jones,Consumer,Mexico,North Asia,Technology,Copiers,500.47,1,0,155.82
+GS-5076,02/12/24,William Jones,Corporate,India,Central,Office Supplies,Art,198.88,3,0.15,27.02
+GS-5431,10-07-2023,Richard Miller,Home Office,United Kingdom,East,Office Supplies,Storage,181.11,1,0,70.97
+GS-5107,09-06-2023,Richard Martinez,Consumer,India,West,Office Supplies,Supplies,95.31,2,0,5.66
+GS-5089,10/28/25,Barbara Davis,Corporate,Mexico,West,Office Supplies,Paper,277.13,,,14.2
+GS-5331,05/28/2023,James Rodriguez,Corporate,Canada,North Asia,Office Supplies,Supplies,151.43,1,,24.8
+GS-5449,2023-12-31,Richard Martinez,Corporate,India,North Asia,Furniture,Furnishings,5602.35,8,0,-217.13
+GS-5200,02/28/2025,Michael Davis,Corporate,Canada,East,Office Supplies,Supplies,12.68,1,0.4,4.59
+GS-5098,04/22/2023,Mary Smith,Home Office,France,South,Furniture,Chairs,3768.45,9,0.2,-164.65
+GS-5307,11/06/2024,Jessica Rodriguez,Consumer,United Kingdom,East,Technology,Phones,4558.47,4,0,1098.21
+GS-5148,02/28/25,Susan Davis,Home Office,Germany,Central,Furniture,Bookcases,4345.62,6,0.15,541.54
+GS-5019,09/03/23,Barbara Johnson,Corporate,United States,North Asia,Office Supplies,Paper,1886.23,8,0,589.54
+GS-5445,06/15/2024,Linda Jones,Corporate,France,West,Office Supplies,Storage,351.2,5,0,128.98
+GS-5233,11/04/2025,Thomas Rodriguez,Consumer,United Kingdom,East,Office Supplies,Supplies,1708.61,9,0,659.75
+GS-5068,11/10/24,Richard Garcia,Home Office,India,East,Furniture,Furnishings,886.29,5,0,-132.05
+GS-5161,2023-09-12,William Miller,Corporate,Australia,South,Technology,Phones,2991.62,4,0,300.88
+GS-5020,04/02/2025,Richard Davis,Home Office,Canada,Central,Office Supplies,Supplies,656.45,3,0,71.88
+GS-5007,2023-07-11,Joseph Johnson,Home Office,United Kingdom,Central,Office Supplies,Supplies,123.13,1,0.15,34.78
+GS-5412,25-01-2023,Joseph Miller,Corporate,Canada,North Asia,Technology,Phones,2109.02,6,0,334.72
+GS-5257,18-01-2025,Jennifer Jones,Home Office,France,North Asia,Furniture,Bookcases,2446.46,3,0,378.69
+GS-5272,10/21/2024,Thomas Jones,Corporate,Canada,Central,Technology,Copiers,3270.48,4,0.15,696.35
+GS-5310,04/13/23,Linda Davis,Home Office,United Kingdom,North Asia,Furniture,Chairs,2550.84,6,0.3,-30.14
+GS-5137,2024-08-22,Mary Jones,Home Office,India,South,Office Supplies,Art,1906.24,9,0.15,364.67
+GS-5105,2023-12-14,Thomas Smith,Consumer,France,Central,Technology,Machines,5447.27,4,0,1647.89
+GS-5442,08/27/2024,Mary Williams,Consumer,United Kingdom,South,Technology,Machines,,3,0.2,685.42
+GS-5499,2023-07-13,Linda Garcia,Home Office,France,EMEA,Technology,Accessories,3061.01,8,0.15,736.73
+GS-5344,21-08-2025,Charles Smith,Consumer,United Kingdom,North Asia,Office Supplies,Paper,295.35,4,0.4,84.33
+GS-5489,24-10-2025,Jennifer Jones,Home Office,Germany,East,Technology,Accessories,7690.31,9,0.2,2161.93
+GS-5129,09/09/25,Elizabeth Garcia,Home Office,France,Central,Furniture,Tables,2416.73,6,0,176.56
+GS-5473,29-02-2024,John Garcia,Corporate,United Kingdom,Central,Office Supplies,Supplies,1180.33,5,0.2,237.55
+GS-5312,03/13/2024,Robert Garcia,Corporate,India,North Asia,Office Supplies,Binders,92.94,1,0.15,32.12
+GS-5139,2025-03-27,Charles Smith,Home Office,Mexico,North Asia,Office Supplies,Supplies,296.06,8,0,19.61
+GS-5219,08/15/2024,Michael Johnson,Corporate,United Kingdom,North Asia,Technology,Accessories,486.79,1,0.15,54.49
+GS-5017,02/14/24,Richard Brown,Consumer,France,North Asia,Technology,Accessories,480.73,1,0.15,28.22
+GS-5447,10/13/24,Thomas Johnson,Consumer,India,West,Office Supplies,Paper,1283.45,8,0.4,475.17
+GS-5472,04/03/2025,Elizabeth Jones,Home Office,Mexico,West,Technology,Copiers,2968.59,4,0.4,578.2
+GS-5402,13-12-2023,Karen Miller,Home Office,Germany,Central,Technology,Phones,1690.31,7,0.2,472.42
+GS-5346,12-07-2023,Mary Brown,Home Office,France,EMEA,Office Supplies,Paper,169.26,1,0.3,10.72
+GS-5316,2025-11-19,Susan Johnson,Home Office,India,West, technology  ,Copiers,3539.1,6,0.15,1193.93
+GS-5188,08/29/23,Susan Rodriguez,Consumer,Canada,South, technology  ,Accessories,1315.37,3,0.3,457.59
+GS-5184,2024-05-11,Elizabeth Smith,Corporate,United Kingdom,North Asia,Technology,Machines,1819.33,7,0.3,370.66
+GS-5197,07-02-2024,James Smith,Home Office,Canada,EMEA,Office Supplies,Binders,759.35,5,0,185.01
+GS-5087,03/22/2024,Jennifer Martinez,Corporate,France,North Asia,Technology,Copiers,3525.93,7,0.2,724.11
+GS-5421,2024-09-12,Karen Miller,Corporate,Mexico,EMEA,Furniture,Chairs,341.75,2,0,-25.13
+GS-5154,05/19/2024,Thomas Williams,Corporate,Australia,North Asia,Office Supplies,Paper,443.48,2,0.2,98.74
+GS-5232,04/09/24,William Davis,Home Office,France,East,Office Supplies,Supplies,143.67,,0,35.98
+GS-5430,08-08-2023,William Johnson,Corporate,United States,West, office supplies  ,Storage,335.03,2,0,124.86
+GS-5091,06/13/2023,David Rodriguez,Consumer,Germany,East,Technology,Phones,3421.46,3,0,1089.6
+GS-5149,09/24/24,James Williams,Home Office,Australia,North Asia, office supplies  ,Labels,1435.87,7,0.3,195.48
+GS-5002,11-09-2023,Susan Smith,Home Office,Canada,West,Office Supplies,Labels,133.72,1,0.3,33.97
+GS-5427,2024-12-17,Thomas Smith,Corporate,India,South,Office Supplies,Binders,,6,0.15,214.13
+GS-5360,08/20/23,Robert Rodriguez,Consumer,Australia,East,Technology,Phones,2970.54,5,0.4,603.26
+GS-5155,2023-03-04,David Martinez,Consumer,Canada,EMEA,Technology,Copiers,913.59,2,0,212.08
+GS-5345,02/20/2025,Jessica Martinez,Consumer,Germany,North Asia,Technology,Copiers,4258.46,4,0,1234.93
+GS-5324,2023-06-06,Sarah Miller,Home Office,United Kingdom,EMEA,Furniture,Tables,2205.83,7,0.15,222.91
+GS-5450,10-02-2024,Barbara Davis,Home Office,Australia,Oceania,Office Supplies,Binders,473.03,5,0.15,123.78
+GS-5446,2025-08-19,Patricia Miller,Consumer,United Kingdom,North Asia,Technology,Copiers,,4,0.4,681.72
+GS-5060,12/05/2025,Robert Williams,Consumer,Canada,EMEA,Office Supplies,Storage,2261.92,8,0,684.47
+GS-5411,09/26/24,Jessica Miller,Corporate,Mexico,Oceania,Furniture,Furnishings,,5,0.2,-35.95
+GS-5126,2024-04-04,William Johnson,Home Office,Australia,Oceania,Office Supplies,Binders,1812.24,9,0.1,686.8
+GS-5185,2025-10-03,Sarah Garcia,Corporate,France,West,Furniture,Tables,1388.97,5,0,271.72
+GS-5008,2025-08-03,Barbara Smith,Home Office,Mexico,Central,Technology,Copiers,264.3,1,0.1,22.5
+GS-5130,2025-12-22,David Williams,Home Office,Canada,East,Office Supplies,Binders,172.6,1,0.1,9.54
+GS-5381,06/11/2025,Sarah Brown,Home Office,Australia,South,Office Supplies,Storage,1257.87,7,0,174.43
+GS-5300,01/11/23,John Garcia,Home Office,Germany,Central,Technology,Accessories,881.83,2,0.1,113.21
+GS-5083,09-04-2025,Michael Miller,Home Office,Australia,,Office Supplies,Labels,594.06,3,0.3,119.97
+GS-5266,10/22/2025,Sarah Williams,Consumer,Germany,East,Technology,Copiers,1309.44,2,0.2,395.28
+GS-5357,10-03-2024,Thomas Johnson,Corporate,France,Oceania,Technology,Phones,396.71,1,0.15,127.72
+GS-5025,23-05-2024,Sarah Smith,Consumer,United Kingdom,North Asia,Office Supplies,Supplies,468.13,9,0.4,149.94
+GS-5011,2025-05-08,James Williams,Corporate,India,West,Office Supplies,Paper,554.68,3,0,89.59
+GS-5243,2024-06-20,John Rodriguez,Corporate,Mexico,Central,Technology,Accessories,2624.98,3,0,547.16
+GS-5372,2023-10-13,Linda Davis,Home Office,United States,Oceania,Technology,Copiers,1561.81,6,0,454.63
+GS-5414,02/18/2025,Susan Williams,Home Office,Australia,West,Furniture,Bookcases,,5,0.2,-266.42
+GS-5117,09-09-2024,Michael Jones,Home Office,France,South,Furniture,Tables,3164.65,6,0.2,604.98
+GS-5226,02/01/2025,Michael Brown,Corporate,United Kingdom,EMEA,Furniture,Bookcases,364.51,9,0.3,23.24
+GS-5343,02/22/2025,Michael Garcia,Consumer,United States,West,Office Supplies,Supplies,81.43,4,0.4,29.08
+GS-5354,13-07-2023,,Consumer,Australia,EMEA, office supplies  ,Art,868.16,8,0.2,341.45
+GS-5304,11/16/2025,Linda Martinez,Consumer,France,East,Technology,Phones,7445.88,6,0,535.48
+GS-5258,03/07/25,Michael Garcia,Corporate,United Kingdom,West,Office Supplies,Supplies,67.57,1,0,22.06
+GS-5147,2024-10-09,Karen Smith,Corporate,Germany,Oceania,Office Supplies,Art,2279.07,8,0,694.47
+GS-5475,2023-07-29,Jennifer Davis,Home Office,Canada,South,Office Supplies,Art,63.13,1,0,22.96
+GS-5195,11-05-2025,David Rodriguez,Home Office,India,East,Technology,Accessories,2915.58,4,0.1,859.66
+GS-5255,09/25/24,Jessica Smith,Home Office,India,West,Technology,Machines,6586.54,9,0.15,1043.35
+GS-5299,25-04-2025,Charles Johnson,Home Office,United States,East,Office Supplies,Labels,204.03,2,0.2,69.99
+GS-5153,02-11-2025,David Davis,Home Office,India,North Asia,Furniture,Furnishings,496.13,3,0.15,-41.03
+GS-5342,12/30/2025,Mary Brown,Corporate,Canada,EMEA,Furniture,Bookcases,4195.32,9,0.4,-132.33
+GS-5144,09/07/2023,James Smith,Corporate,United States,Oceania,Furniture,Chairs,1758.99,8,0,-189.14
+GS-5202,03/29/24,Linda Miller,Consumer,United Kingdom,Central, office supplies  ,Paper,769.61,8,0,274.26
+GS-5440,2025-07-08,William Johnson,Corporate,Mexico,East,Office Supplies,Art,152.03,5,0.1,33.88
+GS-5302,06-05-2024,Michael Williams,Home Office,Mexico,Central, office supplies  ,Storage,160.64,1,0.4,8.88
+GS-5108,03/29/2023,Mary Williams,Consumer,United States,Oceania,Office Supplies,Storage,1200.7,6,0.1,87.67
+GS-5136,11/30/24,Patricia Garcia,Corporate,Germany,Oceania,Furniture,Furnishings,2404.87,4,0.15,105.68
+GS-5397,08/03/2025,Jennifer Brown,Consumer,France,North Asia,Furniture,Tables,1454.44,9,0.2,-157.29
+GS-5160,10/12/2024,Patricia Williams,Consumer,United Kingdom,EMEA,Furniture,Tables,2541.78,5,0.4,220.91
+GS-5455,02/25/2023,Barbara Smith,Corporate,Germany,North Asia, technology  ,Machines,10434.85,7,0,2472.92
+GS-5347,06/22/2024,Charles Miller,Home Office,United States,EMEA,Furniture,Chairs,326.94,2,0,-46.96
+GS-5103,02/07/25,Sarah Smith,Home Office,United Kingdom,East,Office Supplies,Supplies,1798.64,8,0,382.83
+GS-5318,2023-03-13,Karen Davis,Home Office,Germany,EMEA,Office Supplies,Art,736.65,5,0,38.66
+GS-5088,10/25/2024,Sarah Smith,Consumer,France,West,Furniture,Chairs,1292.05,5,0.3,12.28
+GS-5248,12/24/24,Jennifer Jones,Home Office,Canada,North Asia,Furniture,Chairs,2383.99,7,0,288.59
+GS-5249,2023-12-04,Sarah Smith,Corporate,India,West,Office Supplies,Art,,1,0.3,2.99
+GS-5480,10/28/2024,Mary Martinez,Consumer,Australia,EMEA,Office Supplies,Paper,373.1,4,0.4,34.63
+GS-5062,01/03/2023,William Brown,Corporate,France,Central,Furniture,Bookcases,1990.42,5,0.2,395.56
+GS-5308,13-10-2025,Jennifer Davis,Home Office,Australia,East,Office Supplies,Binders,407.48,5,0,119.31
+GS-5054,2024-09-01,David Jones,Corporate,United Kingdom,,Furniture,Chairs,2355.35,5,0.3,451.53
+GS-5214,12/08/2024,David Brown,Consumer,Canada,West,Technology,Phones,2226.98,4,0.15,608.37
+GS-5171,2024-01-17,William Brown,Consumer,United Kingdom,EMEA,Furniture,Furnishings,49.52,1,0.2,4.74
+GS-5280,23-09-2023,Linda Miller,Corporate,India,North Asia,Office Supplies,Supplies,1760.51,6,0,612.83
+GS-5369,08/14/2023,Karen Miller,Home Office,France,South, furniture  ,Chairs,3404.05,4,0,114.7
+GS-5217,15-09-2025,Robert Davis,Consumer,India,West,Office Supplies,Labels,1705.27,8,0,88.77
+GS-5297,13-04-2023,Robert Jones,Consumer,Australia,East,Furniture,Bookcases,1023.45,4,0.2,7.54
+GS-5177,03/16/23,Karen Rodriguez,Home Office,Mexico,Oceania,Furniture,Furnishings,4196.77,6,0.2,-553.18
+GS-5434,12/21/2025,Mary Davis,Home Office,Australia,EMEA,Furniture,Chairs,426.82,1,0.4,17.74
+GS-5212,11/16/23,Michael Jones,Corporate,Germany,North Asia,Office Supplies,Labels,,3,0.1,146.37
+GS-5039,11/17/24,Jennifer Smith,Corporate,France,Central,Furniture,Bookcases,370.75,4,0.1,-19.42
+GS-5340,11/06/25,Charles Jones,Home Office,Canada,EMEA,Office Supplies,Storage,60.07,1,0.1,8.3
+GS-5112,11-08-2024,,Home Office,France,North Asia, technology  ,Phones,3411.42,5,0,706.39
+GS-5301,10/26/24,Sarah Johnson,Home Office,India,South,Furniture,Chairs,207.39,1,,10.15
+GS-5374,04/03/2025,Michael Johnson,Home Office,Australia,Central,Furniture,Chairs,4470.01,8,0.1,-650.77
+GS-5158,04/22/2024,David Martinez,Corporate,Canada,EAST,Furniture,Furnishings,6034.6,7,0,509.34
+GS-5268,2025-07-18,David Smith,Consumer,India,Central,Office Supplies,Paper,584.15,5,0.3,170.34
+GS-5228,02/05/24,Barbara Martinez,Home Office,United Kingdom,East,Office Supplies,Art,,8,0.3,27.51
+GS-5041,04-08-2024,Jessica Williams,Corporate,Mexico,Oceania,Technology,Accessories,715.0,9,0.3,214.92
+GS-5428,2023-05-18,Barbara Miller,Consumer,India,North Asia,Office Supplies,Paper,207.46,1,0.15,56.0
+GS-5382,06/11/2024,Barbara Rodriguez,Corporate,France,Oceania,Technology,Machines,7678.86,8,0.1,515.44
+GS-5477,04/21/23,Mary Williams,Corporate,France,Oceania,Office Supplies,Labels,780.54,6,0,80.64
+GS-5364,2023-09-24,James Jones,Corporate,Canada,East,Technology,Accessories,1385.44,3,0.2,369.62
+GS-5205,09/23/2023,Robert Brown,Corporate,United States,Oceania,Furniture,Tables,361.4,3,0.4,14.71
+GS-5046,2025-09-29,Patricia Brown,Corporate,United Kingdom,East,Furniture,Furnishings,3104.24,8,0.4,-155.4
+GS-5040,03/27/23,Robert Miller,Consumer,India,East,Technology,Phones,330.47,4,0,46.69
+GS-5241,09/26/2023,Michael Jones,Home Office,Australia,Central,Furniture,Bookcases,1368.96,8,0.2,187.15
+GS-5376,2023-02-17,David Miller,Consumer,Mexico,East, furniture  ,Tables,699.93,1,0,-46.58
+GS-5024,03-11-2023,Karen Smith,Consumer,United Kingdom,EMEA, technology  ,Phones,510.52,2,0,120.35
+GS-5253,10/03/2024,David Martinez,Consumer,United States,EMEA,Office Supplies,Binders,764.79,6,0,228.33
+GS-5015,07-09-2025,David Jones,Consumer,Germany,East,Office Supplies,Art,1132.69,9,0.2,137.99
+GS-5375,19-03-2024,Michael Martinez,Home Office,United Kingdom,Central,Furniture,Furnishings,5137.47,8,0.15,-407.57
+GS-5453,01/06/2024,Charles Rodriguez,Corporate,Mexico,North Asia,Technology,Phones,3523.93,4,0,1220.88
+GS-5245,2025-04-11,Linda Garcia,Home Office,Australia,Oceania,Office Supplies,Art,82.2,6,0.4,13.81
+GS-5173,12-02-2023,Sarah Williams,Home Office,United States,South,Technology,Copiers,4358.3,3,0,510.4
+GS-5005,2023-06-17,Jennifer Brown,Consumer,India,Central,Technology,Copiers,5518.44,8,0.15,1724.74
+GS-5395,2024-02-24,Michael Williams,Home Office,United Kingdom,West, technology  ,Machines,4479.73,3,0,1431.59
+GS-5282,05/14/23,Jessica Williams,Corporate,Mexico,South,Technology,Copiers,563.89,,0.1,51.08
+GS-5417,2024-06-14,Susan Williams,Consumer,United Kingdom,Oceania,Furniture,Chairs,1867.11,8,0,-138.63
+GS-5251,2023-01-31,Michael Jones,Consumer,Germany,Oceania,Technology,Machines,8329.12,6,0,946.75
+GS-5004,02/26/24,Mary Martinez,Home Office,Canada,North Asia,Office Supplies,Labels,740.58,6,0.4,147.86
+GS-5170,2023-04-24,Thomas Miller,Consumer,United States,West,Technology,Machines,4288.55,8,0,1297.6
+GS-5384,2025-01-29,Robert Brown,Corporate,Mexico,North Asia,Furniture,Chairs,,6,0,49.82
+GS-5214,12/08/2024,David Brown,Consumer,Canada,West,Technology,Phones,2226.98,4,0.15,608.37
+GS-5067,10/05/2024,Richard Davis,Consumer,United States,Oceania,Office Supplies,Labels,1616.06,6,0.1,607.73
+GS-5349,08/18/24,Sarah Martinez,Home Office,United States,Oceania,Technology,Phones,2502.36,4,0,130.85
+GS-5423,2023-05-31,Jennifer Brown,Home Office,Germany,North Asia,Office Supplies,Paper,1483.27,7,0,576.17
+GS-5497,2025-06-19,Patricia Brown,Consumer,United States,South,Furniture,Tables,3452.02,8,0,-97.42
+GS-5187,2024-02-19,Barbara Williams,Home Office,Australia,South,Technology,Accessories,8436.97,8,0.15,1732.37
+GS-5018,14-06-2023,Barbara Garcia,Corporate,Australia,West,Office Supplies,Art,189.74,6,0.1,40.7
+GS-5250,05/10/2024,Patricia Brown,Home Office,India,North Asia,Office Supplies,Storage,578.25,2,0,150.55
+GS-5287,2024-02-29,Robert Smith,Consumer,India,Central,Office Supplies,Paper,672.18,3,0.2,188.02
+GS-5263,2023-10-01,Robert Smith,Consumer,United States,Central,Office Supplies,Storage,98.97,2,0,30.44
+GS-5361,06/30/2025,Susan Williams,Corporate,India,Central,Furniture,Bookcases,4208.42,6,0.1,47.22
+GS-5119,02/27/24,Patricia Jones,Home Office,Canada,West,Office Supplies,Art,893.69,7,0.1,48.63
+GS-5003,2023-08-30,Susan Williams,Corporate,Germany,East,Furniture,Chairs,931.36,2,0.1,82.61
+GS-5143,11/15/23,Richard Martinez,Consumer,Canada,South,Technology,Copiers,1399.6,2,0.4,300.41
+GS-5246,02/25/2024,Robert Williams,Corporate,France,West,Technology,Machines,5622.58,7,0.4,1413.62
+GS-5317,01/14/2025,Jessica Davis,Home Office,United States,North Asia,Technology,Copiers,185.67,2,0.3,55.78
+GS-5500,2024-09-11,Susan Smith,Corporate,France,North Asia,Office Supplies,Paper,2150.74,9,0,211.3
+GS-5341,13-06-2025,Richard Williams,Home Office,Mexico,EMEA,Technology,Machines,1578.53,9,0.3,131.55
+GS-5439,11/05/25,Susan Jones,Home Office,Canada,EMEA,Furniture,Furnishings,1930.09,3,0,-286.56
+GS-5077,05-11-2025,William Brown,Corporate,Canada,Central,Technology,Accessories,,8,0,636.16
+GS-5273,29-03-2024,Charles Davis,Home Office,Australia,EMEA,Office Supplies,Binders,131.9,6,0.1,41.55
+GS-5194,12/21/2025,Charles Garcia,Home Office,United Kingdom,South,Office Supplies,Binders,94.12,2,0.15,15.18
+GS-5371,2025-09-13,Patricia Davis,Consumer,Australia,Central,Furniture,Chairs,1679.19,9,0,-245.48
+GS-5492,12/02/2025,John Williams,Corporate,Germany,North Asia,Furniture,Bookcases,349.65,8,0,56.5
+GS-5006,09/28/25,David Williams,Consumer,Mexico,East,Technology,Phones,769.32,9,0.2,192.69
+GS-5116,24-10-2024,Robert Davis,Home Office,Australia,Central,Furniture,Bookcases,1948.26,5,0.1,
+GS-5027,10/08/23,Michael Davis,Home Office,India,Oceania,Technology,Accessories,407.43,2,0.1,74.41
+GS-5122,07/21/2025,Susan Davis,Corporate,Germany,Oceania, office supplies  ,Supplies,452.07,3,0.2,87.37
+GS-5001,01/18/2025,,Consumer,United States,South,Office Supplies,Storage,382.71,2,0.3,47.89
+GS-5320,25-10-2024,Barbara Jones,Corporate,Mexico,EMEA,Technology,Phones,1006.86,1,0.2,200.09
+GS-5227,05/09/23,Susan Garcia,Home Office,United States,East,Furniture,Tables,112.96,3,0,20.85
+GS-5072,2025-03-02,Jessica Davis,Consumer,France,East,Furniture,Bookcases,1484.61,3,0.4,200.69
+GS-5053,04/21/25,John Smith,Home Office,France,North Asia,Furniture,Furnishings,1694.93,5,0.4,-172.03
+GS-5128,07/01/24,Barbara Brown,Corporate,Germany,Oceania,Office Supplies,Paper,374.04,3,0.4,147.38
+GS-5456,18-10-2023,Barbara Jones,Corporate,Germany,Central,Office Supplies,Supplies,103.32,,0,10.57
+GS-5047,07/28/2025,James Jones,Corporate,Canada,Central,Furniture,Chairs,5054.51,8,0.15,954.48
+GS-5388,12/21/2023,John Smith,Consumer,India,Oceania,Furniture,Furnishings,2541.68,4,0,-377.75
+GS-5286,03/19/25,William Jones,Corporate,Australia,East,Technology,Machines,2905.12,4,0.3,412.68
+GS-5211,20-07-2023,Richard Garcia,Consumer,United Kingdom,Oceania,Office Supplies,Labels,363.94,4,0,52.7
+GS-5403,06/15/24,Patricia Johnson,Home Office,United Kingdom,West,Office Supplies,Labels,433.4,,0.4,166.75
+GS-5277,2025-01-29,Linda Martinez,Home Office,United Kingdom,Central,Furniture,Chairs,5891.57,9,0.1,-362.31
+GS-5443,06/29/25,Thomas Smith,Corporate,France,EMEA,Technology,Copiers,,1,0.1,5.84
+GS-5145,19-01-2025,Jennifer Smith,Corporate,France,North Asia,Office Supplies,Supplies,1189.45,9,0.4,94.56
+GS-5413,09-07-2023,Robert Miller,Consumer,Mexico,South,Technology,Phones,4856.02,6,0,1437.98
+GS-5339,01/15/25,Patricia Williams,Corporate,Canada,EMEA,Furniture,Furnishings,2173.62,6,0.2,-263.1
+GS-5021,18-12-2024,Karen Davis,Home Office,Germany,EMEA,Furniture,Furnishings,507.33,1,0,-52.84
+GS-5221,06/25/2024,David Martinez,Consumer,United Kingdom,South,Furniture,Bookcases,4256.95,8,0.1,786.92
+GS-5488,10/18/24,Richard Brown,Consumer,United States,EMEA, furniture  ,Tables,4448.57,8,0.1,106.57
+GS-5100,06/25/2024,William Miller,Home Office,Germany,East,Office Supplies,Labels,77.61,6,0.4,26.18
+GS-5388,12/21/2023,John Smith,Consumer,India,Oceania,Furniture,Furnishings,2541.68,4,0,-377.75
+GS-5400,09/22/2023,Mary Rodriguez,Consumer,India,East,Furniture,Furnishings,2176.53,5,0,145.33
+GS-5157,04/15/2023,John Smith,Corporate,Germany,West,Furniture,Tables,2471.62,8,0.4,382.44
+GS-5037,2023-05-25,Robert Smith,Consumer,Australia,South,Technology,Accessories,4013.72,7,0.15,267.4
+GS-5071,2023-03-31,William Garcia,Corporate,Australia,North Asia,Furniture,Bookcases,2887.45,5,0.15,263.77
+GS-5378,10-12-2023,David Smith,Home Office,Germany,North Asia,Furniture,Chairs,2228.1,8,0.3,-271.65
+GS-5231,10-04-2024,William Johnson,Corporate,United Kingdom,North Asia,Technology,Accessories,2617.86,2,0.1,290.18
+GS-5186,05/08/23,Barbara Davis,Home Office,Canada,North Asia,Furniture,Chairs,1360.56,2,0.1,-35.46
+GS-5303,06/25/2024,Jennifer Williams,Consumer,France,Oceania, technology  ,Accessories,1130.17,2,0.15,268.16
+GS-5285,2024-10-18,Mary Williams,Corporate,Germany,EMEA,Furniture,Furnishings,498.57,3,0.15,96.61
+GS-5451,26-05-2023,James Brown,Corporate,Canada,Oceania,Technology,Accessories,3186.52,4,0,792.72
+GS-5183,19-07-2025,Sarah Jones,Home Office,Canada,Oceania,Office Supplies,Storage,708.68,6,0.4,85.34
+GS-5351,2024-09-11,Barbara Jones,Consumer,Canada,EMEA, technology  ,Accessories,6239.75,6,0.1,588.7
+GS-5415,13-02-2025,Robert Martinez,Home Office,United States,South,Technology,Accessories,2842.62,9,0,918.33
+GS-5272,10/21/2024,Thomas Jones,Corporate,Canada,Central,Technology,Copiers,3270.48,4,0.15,696.35
+GS-5356,01/21/2025,Susan Garcia,Corporate,United States,East,Furniture,Chairs,1343.07,3,0.1,252.46
+GS-5181,04/29/2024,James Miller,Home Office,Canada,Central,Technology,Phones,1400.72,3,0,198.37
+GS-5380,12/20/25,Susan Johnson,Consumer,Germany,EMEA,Furniture,Tables,6916.22,9,0,916.17
+GS-5162,2023-06-09,Jennifer Brown,Consumer,France,South,Technology,Phones,10709.01,8,0,984.47
+GS-5386,06-02-2023,Jennifer Davis,Corporate,Mexico,Central,Technology,Machines,2796.04,5,0.1,238.06
+GS-5347,06/22/2024,Charles Miller,Home Office,United States,EMEA, furniture  ,Chairs,326.94,2,0,-46.96
+GS-5391,10/24/25,David Garcia,Consumer,India,Oceania,Furniture,Bookcases,1374.54,9,0,84.96
+GS-5422,06/19/25,Susan Davis,Consumer,India,East,Furniture,Tables,3576.71,9,0.1,-189.63
+GS-5496,2024-03-27,Joseph Brown,Corporate,United Kingdom,North Asia,Office Supplies,Supplies,687.46,9,0.1,263.83
+GS-5334,07/14/2024,Barbara Johnson,Corporate,India,East,Furniture,Chairs,3394.95,9,0.3,-33.78
+GS-5498,11-04-2025,Barbara Davis,Consumer,France,South,Technology,Machines,1459.33,3,0.4,140.43
+GS-5236,2023-01-24,Barbara Garcia,Consumer,Australia,Oceania,Technology,Phones,1641.22,9,0.2,265.72
+GS-5438,2025-09-27,David Williams,Home Office,India,EMEA,Office Supplies,Supplies,2065.96,8,0,818.26
+GS-5079,01/13/2023,,Corporate,Germany,EMEA,Office Supplies,Paper,1042.47,6,0.1,311.07
+GS-5334,07/14/2024,Barbara Johnson,Corporate,India,East,Furniture,Chairs,3394.95,9,0.3,-33.78
+GS-5176,09-04-2024,Charles Brown,Home Office,Germany,South,Furniture,Bookcases,4282.84,7,0,50.19
+GS-5178,10/18/24,,Home Office,Australia,EMEA,Office Supplies,Storage,2295.46,9,0,157.8
+GS-5462,07-07-2023,William Davis,Corporate,France,Oceania,Furniture,Chairs,2282.74,4,0.3,-339.56
+GS-5064,2023-03-11,Linda Davis,Corporate,Mexico,Oceania,Office Supplies,Storage,1366.52,7,0.1,241.62
+GS-5355,2024-04-17,James Garcia,Home Office,Mexico,EAST,Office Supplies,Storage,885.33,4,0.2,146.12
+GS-5141,25-01-2025,Patricia Smith,Corporate,United States,EMEA,Technology,Accessories,5059.55,5,0.15,1106.17
+GS-5075,21-12-2023,Jessica Davis,Corporate,Canada,West,Technology,Phones,971.0,4,0,182.82
+GS-5029,2025-04-07,Susan Rodriguez,Consumer,France,West,Office Supplies,Binders,206.84,2,0.2,36.16
+GS-5457,08/06/2025,Jessica Miller,Home Office,Canada,North Asia,Office Supplies,Paper,592.91,3,0.1,78.66
+GS-5134,2025-10-16,David Davis,Consumer,United States,North Asia,Office Supplies,Storage,1770.77,7,0,320.93
+GS-5216,2024-04-28,Sarah Williams,Consumer,India,East,Office Supplies,Storage,377.56,6,0.2,26.73
+GS-5362,2024-11-18,Michael Garcia,Consumer,France,EMEA,Furniture,Furnishings,1147.31,2,0,167.48
+GS-5424,08/10/2025,Richard Williams,Corporate,Australia,South,Office Supplies,Supplies,110.62,8,0.2,35.9
+GS-5052,2024-05-25,Elizabeth Williams,Consumer,Canada,Central,Office Supplies,Labels,561.5,6,0.3,90.1
+GS-5051,03/15/25,Barbara Johnson,Corporate,India,Oceania,Furniture,Bookcases,3775.59,6,0.3,212.23
+GS-5276,08/17/23,Elizabeth Davis,Corporate,India,,Office Supplies,Supplies,576.65,3,0,176.3
+GS-5481,29-03-2025,Patricia Garcia,Consumer,United States,Central,Office Supplies,Binders,1068.63,6,0.1,211.41
+GS-5209,2025-10-21,Sarah Garcia,Consumer,Canada,Oceania,Office Supplies,Storage,111.39,2,0.1,33.59
+GS-5165,10/13/24,Jessica Johnson,Corporate,Germany,Central,Technology,Machines,12236.35,9,0,1030.92
+GS-5409,2025-07-22,Sarah Smith,Home Office,Germany,EMEA,Furniture,Tables,1405.09,4,0.2,16.34
+GS-5078,24-08-2024,Barbara Smith,Corporate,France,South,Furniture,Bookcases,534.87,4,0,-44.74
+GS-5050,11/09/2024,David Johnson,Corporate,Australia,South, technology  ,Accessories,3644.16,7,0,552.02
+GS-5201,2023-12-22,Jennifer Martinez,Consumer,France,West,Furniture,Chairs,240.46,8,0.15,36.9
+GS-5131,01/16/24,,Home Office,Canada,Central,Furniture,Tables,2319.84,7,0,-224.01
+GS-5291,02/28/2024,Jennifer Williams,Home Office,France,EMEA,Furniture,Tables,870.25,2,0,-69.12
+GS-5061,14-09-2024,Charles Smith,Consumer,Germany,East,Technology,Phones,6708.7,7,0,1398.6
+GS-5294,11-07-2023,Elizabeth Brown,Consumer,Mexico,Central,Office Supplies,Labels,795.28,7,0.2,242.47
+GS-5322,10/19/24,Michael Martinez,Corporate,India,Central,Technology,Accessories,2664.74,6,0.3,678.09
+GS-5470,2025-02-04,David Williams,Home Office,United Kingdom,,Office Supplies,Paper,529.03,4,0.15,135.33
+GS-5275,05/30/24,Susan Williams,Consumer,Mexico,EMEA,Office Supplies,Art,270.25,9,0.15,47.25
+GS-5385,04/11/25,Thomas Williams,Consumer,Canada,Central,Furniture,Chairs,3790.98,8,0.2,54.4
+GS-5392,09/29/2024,James Brown,Home Office,India,South,Furniture,Furnishings,1964.88,3,0.1,-229.94
+GS-5049,11/22/2023,Richard Smith,Corporate,United Kingdom,West,Furniture,Tables,5095.97,7,0.15,451.28
+GS-5383,01/05/24,Jessica Garcia,Corporate,United States,EMEA,Technology,Machines,4031.46,4,0.3,1151.82
+GS-5234,10-07-2023,Charles Davis,Consumer,Germany,South,Office Supplies,Supplies,725.4,7,0.1,193.37
+GS-5311,09/16/2024,Karen Miller,Home Office,Australia,West,Office Supplies,Labels,112.37,2,0.4,29.37
+GS-5169,06/29/23,Karen Johnson,Consumer,Germany,Oceania,Technology,Accessories,3115.41,3,0.1,319.63
+GS-5271,08/27/25,Charles Smith,Corporate,Australia,North Asia,Technology,Copiers,4975.03,7,0.1,1132.76
+GS-5460,15-05-2024,Thomas Davis,Consumer,India,South,Technology,Phones,419.31,2,0.3,
+GS-5404,2023-08-08,Michael Davis,Home Office,Germany,West,Office Supplies,Supplies,1304.84,9,0.4,77.87
+GS-5410,22-02-2023,David Smith,Consumer,Canada,East, office supplies  ,Storage,913.27,8,0,242.26
+GS-5190,2024-01-13,Joseph Jones,Corporate,United Kingdom,EAST,Technology,Machines,7649.97,7,0.1,1382.3
+GS-5425,2023-10-25,Sarah Smith,Consumer,India,South,Technology,Copiers,5577.58,6,0.1,946.16
+GS-5123,22-03-2024,Mary Jones,Consumer,United Kingdom,EMEA,Furniture,Furnishings,2089.95,4,0.2,382.39
+GS-5419,07/12/24,Karen Brown,Home Office,United Kingdom,Oceania,Technology,Phones,834.83,1,0.4,54.9
+GS-5166,2024-02-17,Patricia Jones,Corporate,United Kingdom,North Asia,Technology,Accessories,2435.35,4,0.1,312.84
+GS-5283,11/07/24,Elizabeth Rodriguez,Home Office,United States,South,Technology,Accessories,4665.29,4,0,398.58
+GS-5471,01/15/2024,Susan Martinez,Corporate,United States,North Asia,Technology,Accessories,5255.36,8,0.2,697.58
+GS-5198,11/09/2025,Jennifer Rodriguez,Consumer,Canada,South,Technology,Accessories,497.34,9,0.4,36.23
+GS-5482,08/16/2025,Jessica Davis,Corporate,India,East,Office Supplies,Supplies,84.17,4,,15.41
+GS-5065,30-09-2024,Jessica Brown,Consumer,Canada,Oceania,Furniture,Tables,1154.02,5,0,-83.66
+GS-5093,10-09-2025,William Rodriguez,Consumer,United Kingdom,Central,Office Supplies,Paper,574.74,4,0.2,152.62
+GS-5207,23-01-2025,Joseph Martinez,Home Office,India,West,Office Supplies,Supplies,372.67,3,0,85.18
+GS-5229,08/31/24,David Martinez,Consumer,Canada,South,Technology,Accessories,3650.52,3,0.15,709.0
+GS-5464,05/25/2023,Robert Johnson,Consumer,Mexico,Oceania,Office Supplies,Binders,231.26,2,0.3,91.74
+GS-5230,24-06-2023,Linda Davis,Consumer,United States,Oceania,Office Supplies,Paper,1119.12,7,0.2,201.67
+GS-5069,06/04/2025,Barbara Jones,Corporate,France,East,Office Supplies,Binders,70.31,6,0.4,15.17
+GS-5478,03/13/25,William Smith,Home Office,Mexico,South,Furniture,Tables,1150.13,6,0,142.3
+GS-5164,2023-11-02,Robert Davis,Home Office,United Kingdom,West,Technology,Phones,558.01,1,0.15,69.21
+GS-5485,05-03-2024,Barbara Jones,Consumer,United Kingdom,East,Technology,Accessories,6744.88,6,0.15,1061.19
+GS-5338,09/18/2024,David Garcia,Home Office,Germany,Oceania,Technology,Machines,479.43,6,0.3,49.17
+GS-5278,2024-10-25,Sarah Jones,Corporate,Germany,East,Furniture,Tables,288.47,2,0.4,40.95
+GS-5080,20-03-2023,Michael Jones,Consumer,Germany,,Furniture,Tables,4137.43,7,0.2,565.14
+GS-5467,21-07-2024,Barbara Miller,Home Office,Germany,Central,Technology,Machines,1468.33,1,0,266.33
+GS-5210,09-08-2025,Barbara Miller,Corporate,Mexico,EMEA,Office Supplies,Storage,1350.42,6,0.2,150.89
+GS-5407,05/15/2024,Susan Martinez,Consumer,France,East,Office Supplies,Art,757.96,3,0.15,231.04
+GS-5081,09/17/2025,Jessica Rodriguez,Consumer,France,East,Furniture,Tables,3465.97,9,0,445.53
+GS-5352,12/01/25,Karen Brown,Consumer,United States,East,Furniture,Bookcases,1705.57,4,0,-12.64
+GS-5260,2024-02-21,Linda Garcia,Consumer,Mexico,Central,Office Supplies,Labels,686.86,5,0.4,188.85
+GS-5056,30-01-2024,Robert Rodriguez,Corporate,United Kingdom,EMEA,Office Supplies,Art,50.82,2,0.2,8.62
+GS-5353,23-04-2023,Robert Miller,Home Office,United States,Oceania,Furniture,Bookcases,2841.43,5,0,-134.46
+GS-5490,16-08-2023,Jessica Martinez,Home Office,Germany,North Asia,Office Supplies,Paper,308.7,4,0.1,47.96
+GS-5436,01/11/25,Thomas Smith,Home Office,United States,West,Furniture,Furnishings,3154.84,7,0.3,-264.48
+GS-5420,18-12-2023,David Davis,Consumer,Mexico,EMEA, furniture  ,Bookcases,3232.52,4,0.1,-104.68
+GS-5151,09/19/25,Sarah Johnson,Corporate,United Kingdom,Central,Furniture,Chairs,694.87,4,0.15,78.22
+GS-5156,07/18/23,William Miller,Corporate,France,North Asia,Furniture,Furnishings,1778.64,3,0.15,242.95
+GS-5066,26-04-2023,Jessica Miller,Consumer,Germany,North Asia,Technology,Copiers,1386.79,1,0,91.95
+GS-5095,2023-08-03,Thomas Martinez,Home Office,United Kingdom,EMEA,Technology,Machines,8342.79,7,0.2,1993.37
+GS-5401,04/15/2023,Richard Johnson,Consumer,Canada,South,Technology,Machines,1402.93,3,0,393.35
+GS-5031,2025-05-14,William Williams,Consumer,United States,Central,Furniture,Tables,2069.14,9,,78.23
+GS-5309,09/04/2024,Richard Rodriguez,Corporate,Germany,EMEA,Technology,Copiers,668.91,5,0.1,190.6
+GS-5014,08/29/2025,Karen Garcia,Corporate,India,West,Furniture,Furnishings,625.72,8,0.4,13.03
+GS-5074,29-10-2024,Mary Davis,Consumer,Mexico,West,Office Supplies,Storage,500.1,2,0.15,179.64
+GS-5429,05-06-2023,Richard Smith,Consumer,United Kingdom,EMEA,Office Supplies,Art,200.59,3,0,61.75
+GS-5163,04/23/24,David Garcia,Corporate,Canada,OCEANIA,Office Supplies,Labels,211.17,6,0.1,
+GS-5333,22-03-2024,Charles Brown,Home Office,Australia,Central,Office Supplies,Supplies,792.94,9,0,309.93
+GS-5010,11/06/2023,Richard Brown,Corporate,Mexico,Oceania,Technology,Machines,1222.06,4,0,146.14
+GS-5274,31-07-2025,Jennifer Williams,Consumer,Australia,EMEA,Technology,Accessories,783.01,1,0.2,233.52
+GS-5426,25-08-2023,Jennifer Jones,Home Office,Mexico,North Asia,Office Supplies,Storage,215.82,1,0.2,71.26
+GS-5191,01/22/2023,Michael Miller,Corporate,France,Central,Furniture,Tables,484.67,8,0.15,23.13
+GS-5022,2024-03-11,James Jones,Consumer,France,South,Technology,Accessories,3961.09,6,0.15,1105.56
+GS-5491,10/07/25,Robert Garcia,Home Office,Australia,Oceania,Technology,Copiers,847.26,1,0,84.09
+GS-5240,03/14/25,John Williams,Consumer,United States,EMEA, technology  ,Copiers,8136.34,8,0.3,2098.16
+GS-5298,07/20/2025,John Rodriguez,Corporate,Canada,West,Technology,Machines,2379.49,3,0.3,199.61
+GS-5458,03/04/25,John Davis,Consumer,Australia,EMEA,Furniture,Chairs,1287.61,4,0,151.67
+GS-5215,07/16/2025,David Rodriguez,Corporate,Mexico,Central, technology  ,Phones,9279.47,9,0,1037.36
+GS-5373,07/27/2025,Linda Smith,Home Office,Germany,Oceania,Office Supplies,Supplies,412.7,5,0.4,143.43
+GS-5479,11-02-2023,Michael Brown,Home Office,United States,West,Office Supplies,Art,330.01,4,0.1,39.62
+GS-5070,04/08/2025,Susan Brown,Consumer,United Kingdom,Central,Furniture,Tables,303.23,1,0.15,3.77
+GS-5244,2025-01-13,Charles Johnson,Corporate,France,EMEA,Technology,Phones,3599.73,3,0,437.05
+GS-5474,03/08/23,Barbara Miller,Corporate,United States,Central,Technology,Phones,6501.92,5,0.1,1348.71
+GS-5264,11/18/2024,David Miller,Corporate,Canada,South,Office Supplies,Supplies,177.66,1,0,21.4
+GS-5189,2024-08-12,Joseph Davis,Corporate,Canada,North Asia,Office Supplies,Paper,575.89,9,0.3,107.54
+GS-5124,2023-02-02,Jessica Rodriguez,Home Office,France,North Asia,Furniture,Furnishings,3483.86,8,0.1,-22.22
+GS-5016,2025-11-27,John Jones,Home Office,India,EMEA, furniture  ,Bookcases,2624.59,4,0.2,-66.94
+GS-5090,08/08/2023,Jessica Miller,Consumer,United Kingdom,EMEA,Furniture,Furnishings,170.11,2,0.4,0.12
+GS-5284,07/19/2025,Michael Martinez,Consumer,United Kingdom,East,Technology,Phones,4481.25,6,0.4,492.72
+GS-5057,27-04-2025,Susan Miller,Consumer,France,Central,Furniture,Tables,214.72,1,0.4,-6.79
+GS-5459,2023-05-23,Jennifer Brown,Home Office,United States,West,Office Supplies,Paper,46.78,2,0.2,7.77
+GS-5448,03-11-2024,Sarah Davis,Consumer,Australia,North Asia,Office Supplies,Art,742.89,7,0,61.94
+GS-5296,01-07-2023,Charles Rodriguez,Home Office,India,Central, furniture  ,Furnishings,515.26,4,0.15,
+GS-5092,03/28/2024,Elizabeth Williams,Corporate,Germany,West,Furniture,Bookcases,3773.71,5,0,240.22
+GS-5152,01/20/23,Michael Jones,Corporate,Mexico,Oceania,Technology,Phones,4299.54,6,0,328.1
+GS-5262,2024-03-05,Charles Smith,Consumer,United Kingdom,North Asia,Office Supplies,Supplies,149.01,8,0,47.81
+GS-5265,2023-04-09,Patricia Smith,Home Office,Mexico,North Asia,Furniture,Chairs,689.32,8,0,-76.78
+GS-5337,02/16/2023,Sarah Jones,Consumer,India,EMEA,Technology,Accessories,119.81,1,0.15,13.38
+GS-5323,07/11/25,Patricia Brown,Corporate,United Kingdom,EMEA,Office Supplies,Binders,1157.69,,0,373.39
+GS-5444,15-01-2024,Elizabeth Garcia,Home Office,Canada,South,Office Supplies,Paper,498.11,3,0.15,157.02
+GS-5085,28-11-2023,Barbara Jones,Consumer,Germany,Oceania,Technology,Machines,10022.22,8,0.1,828.21
+GS-5321,2023-12-16,Elizabeth Rodriguez,Consumer,United States,North Asia,Furniture,Chairs,4589.77,7,0.2,254.94
+GS-5127,18-08-2025,John Brown,Consumer,Germany,West,Office Supplies,Binders,1030.34,7,0.4,104.26
+GS-5138,2024-10-11,David Brown,Consumer,United Kingdom,West,Technology,Machines,469.96,2,0,160.64
+GS-5477,04/21/23,Mary Williams,Corporate,France,Oceania,Office Supplies,Labels,780.54,6,0,80.64
+GS-5174,06/19/2024,Patricia Brown,Consumer,United States,Central,Furniture,Tables,5461.05,8,0.1,398.07
+GS-5224,05/05/2024,Barbara Jones,Home Office,Germany,Central,Office Supplies,Storage,120.19,,0,29.86
+GS-5335,05/27/23,David Jones,Home Office,Australia,EMEA,Furniture,Bookcases,3821.58,8,0.1,3.69
+GS-5096,24-06-2025,David Johnson,Corporate,Germany,Central,Office Supplies,Binders,48.57,1,0.15,15.07
+GS-5295,12/09/2025,Patricia Brown,Corporate,United States,East,Technology,Copiers,3772.8,8,0,582.46
+GS-5180,2023-03-12,Mary Smith,Corporate,Mexico,South,Furniture,Chairs,7457.39,9,0,508.7
+GS-5196,04/22/2025,Charles Smith,Corporate,Canada,East,Office Supplies,Storage,2136.17,9,0,336.15
+GS-5314,12/20/24,Jennifer Brown,Corporate,Germany,Central,Office Supplies,Art,777.82,9,0.1,125.6
+GS-5044,25-04-2024,John Jones,Corporate,United Kingdom,Oceania,Technology,Phones,1845.92,8,0.4,452.21
+GS-5023,11/24/25,Barbara Davis,Consumer,Germany,EMEA,Technology,Copiers,3748.06,3,0,1174.83
+GS-5399,12/31/25,Susan Garcia,Home Office,United Kingdom,EMEA, office supplies  ,Art,1410.17,6,0,428.19
+GS-5199,23-10-2024,,Home Office,United States,South,Office Supplies,Paper,648.18,3,0,112.68
+GS-5120,04/08/2025,William Martinez,Consumer,United States,South,Technology,Machines,5509.42,7,0.3,1776.24
+GS-5045,08-06-2023,Karen Brown,Consumer,India,South,Office Supplies,Labels,514.37,5,0,143.01
+GS-5224,05/05/2024,Barbara Jones,Home Office,Germany,Central,Office Supplies,Storage,120.19,,0,29.86
+GS-5140,03/11/2024,Karen Johnson,Home Office,Germany,North Asia,Technology,Copiers,3051.46,3,0,571.73
+GS-5281,03/16/25,Joseph Miller,Consumer,Canada,Central,Technology,Accessories,770.07,1,0,246.73
+GS-5289,07/20/25,Michael Brown,Corporate,United Kingdom,EMEA,Office Supplies,Storage,1123.13,4,0,231.04
+GS-5332,03/08/2023,Mary Davis,Home Office,India,SOUTH,Technology,Accessories,5975.29,8,0.1,1136.95
+GS-5204,05/16/24,Susan Garcia,Consumer,Canada,Oceania,Office Supplies,Binders,171.93,4,0.3,25.66
+GS-5104,2024-11-18,Mary Johnson,Home Office,France,Central,Furniture,Bookcases,4089.74,9,0.3,-232.72
+GS-5305,03-08-2025,David Johnson,Corporate,Germany,North Asia,Furniture,Chairs,192.89,7,0.3,
+GS-5365,23-05-2024,Thomas Johnson,Consumer,Australia,Central,Technology,Machines,417.29,1,0.1,68.53
+GS-5408,01-10-2023,Susan Jones,Corporate,Australia,OCEANIA,Office Supplies,Paper,131.23,1,0.2,22.01
+GS-5121,2025-06-04,Patricia Davis,Home Office,Germany,Oceania,Furniture,Chairs,1613.01,7,0.1,153.6
+GS-5263,2023-10-01,Robert Smith,Consumer,United States,Central,Office Supplies,Storage,98.97,2,0,30.44
+GS-5313,05/10/2024,Joseph Miller,Home Office,Germany,Central,Office Supplies,Labels,481.71,7,0,129.82
+GS-5048,2025-12-09,John Williams,Home Office,Canada,West, office supplies  ,Storage,2188.35,9,0.15,210.98
+GS-5466,04/03/2023,James Williams,Consumer,Mexico,South,Furniture,Bookcases,115.39,1,0.1,-4.3
+GS-5350,08/15/2023,Michael Miller,Home Office,Canada,West,Furniture,Furnishings,1010.24,2,0,-26.89
